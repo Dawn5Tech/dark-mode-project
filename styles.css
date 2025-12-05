@@ -1,0 +1,62 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5; /* Light mode default */
+    color: #222;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  header, footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  button.cta {
+    background-color: #007acc;
+    color: #fff;
+  }
+  
+  button.cta:hover {
+    background-color: #005f99;
+  }
+  
+  /* Dark Mode Styles */
+  body.dark-mode {
+    background-color: #1f1f1f; /* Dark gray */
+    color: #ddd;
+  }
+  
+  body.dark-mode button.cta {
+    background-color: #3399ff;
+    color: #fff;
+  }
+  
+  body.dark-mode button.cta:hover {
+    background-color: #1a73e8;
+  }
+  
+  body.dark-mode header button#theme-toggle {
+    background-color: #444;
+    color: #fff;
+  }
+  
+  /* Sections */
+  section {
+    margin-bottom: 30px;
+  }
+  
+  ul li {
+    margin-bottom: 8px;
+  }
